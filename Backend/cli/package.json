@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "name": "cli",
+  "version": "1.0.0",
+  "main": "cli.js",
+  "bin": {
+    "agent": "./cli.js"
+  },
+  "scripts": {
+    "start-cli": "node cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
